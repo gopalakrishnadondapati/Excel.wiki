@@ -2,7 +2,7 @@
 
 Using the same syntax as IF function 
 
-=IF(Logical_test,value_for.True,IF(Logical_test,value_for.True,....))
+`=IF(Logical_test,value_for.True,IF(Logical_test,value_for.True,....))`
 
 Maximum levels for Multiple IF Conditions are 64.
 
